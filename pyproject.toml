@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "karaoke-studio"
+dynamic = ["version"]
+description = "Build a karaoke library from song names: lyrics from USDB, audio and video from YouTube."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Parsa Jahantab" }]
+keywords = ["karaoke", "ultrastar", "usdb", "yt-dlp", "selenium"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: X11 Applications :: Qt",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+dependencies = [
+    "selenium>=4.20",
+    "yt-dlp[default]>=2025.10.22",
+    "secretstorage>=3.3; sys_platform == 'linux'",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.6"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+karaoke-dl = "karaoke_downloader:main"
+
+[project.gui-scripts]
+karaoke-studio = "karaoke_gui:main"
+
+[tool.setuptools]
+py-modules = ["karaoke_downloader", "karaoke_gui"]
+
+[tool.setuptools.dynamic]
+version = { attr = "karaoke_downloader.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not network'"
+markers = [
+    "network: needs internet (USDB tests also need a browser logged in to USDB); run with: pytest -m network",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]

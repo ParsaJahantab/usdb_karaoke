@@ -34,6 +34,7 @@ tilde_backup/
 
 # --- Local screenshots / scratch docs ---------------------------------
 docs/
+HANDOFF.md
 
 # --- Editors and operating systems -------------------------------------
 .vscode/
