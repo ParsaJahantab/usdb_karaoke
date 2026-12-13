@@ -1,0 +1,60 @@
+# One song per line: "Artist - Title"
+# Optional: force a YouTube video with "| <url>", or use an exact USDB id with "usdb:<id>"
+
+# Bruno Mars
+Bruno Mars - Just The Way You Are
+Bruno Mars - Grenade
+Bruno Mars - Locked Out Of Heaven
+Bruno Mars - When I Was Your Man
+Bruno Mars - Count On Me
+Bruno Mars - The Lazy Song
+Bruno Mars - Treasure
+Bruno Mars - 24K Magic
+Bruno Mars - Talking To The Moon
+Mark Ronson - Uptown Funk
+
+# Michael Jackson
+Michael Jackson - Billie Jean
+Michael Jackson - Beat It
+Michael Jackson - Thriller
+Michael Jackson - Man In The Mirror
+Michael Jackson - Black Or White
+Michael Jackson - Smooth Criminal
+Michael Jackson - Bad
+Michael Jackson - Rock With You
+Michael Jackson - Heal The World
+Michael Jackson - You Are Not Alone
+
+# Britney Spears
+Britney Spears - Baby One More Time
+Britney Spears - Oops
+Britney Spears - Toxic
+Britney Spears - Circus
+Britney Spears - Womanizer
+Britney Spears - Lucky
+Britney Spears - Stronger
+Britney Spears - Sometimes
+Britney Spears - Everytime
+Britney Spears - Gimme More
+
+# Karaoke classics
+Queen - Bohemian Rhapsody
+Queen - Don't Stop Me Now
+ABBA - Dancing Queen
+ABBA - Mamma Mia
+Journey - Don't Stop Believin
+Whitney Houston - I Wanna Dance With Somebody
+Bon Jovi - Livin' On A Prayer
+Adele - Rolling In The Deep
+Adele - Someone Like You
+Katy Perry - Firework
+Lady Gaga - Bad Romance
+Lady Gaga - Poker Face
+Rihanna - Umbrella
+Backstreet Boys - I Want It That Way
+Spice Girls - Wannabe
+Toto - Africa
+Gloria Gaynor - I Will Survive
+Ed Sheeran - Shape Of You
+Taylor Swift - Shake It Off
+Cyndi Lauper - Girls Just Want To Have Fun

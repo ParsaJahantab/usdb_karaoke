@@ -1,0 +1,8 @@
+# Core (command line + GUI)
+selenium>=4.20
+yt-dlp[default]>=2025.10.22
+# Lets yt-dlp read your browser's YouTube cookies on Linux (only needed there)
+secretstorage>=3.3; sys_platform == "linux"
+
+# GUI (karaoke_gui.py)
+PySide6>=6.6

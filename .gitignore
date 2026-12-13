@@ -1,0 +1,45 @@
+# --- Python -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Downloaded songs and media (can be many GB) -----------------------
+karaoke_songs*/
+*.mp3
+*.mp4
+*.m4a
+*.webm
+*.part
+*.ytdl
+.try-*
+*.zip
+
+# --- Files the app writes while running --------------------------------
+*.log
+failed_songs.txt
+songs_queue.txt
+tilde_backup/
+.karaoke.lock
+.karaoke.json
+
+# --- Local screenshots / scratch docs ---------------------------------
+docs/
+
+# --- Editors and operating systems -------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

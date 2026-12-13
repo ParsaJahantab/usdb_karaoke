@@ -1,0 +1,87 @@
+# Batch 2: 60 karaoke favourites + 6 Christmas + 5 German songs
+
+# Classics (60s-80s)
+The Beatles - Hey Jude
+The Beatles - Let It Be
+Elvis Presley - Can't Help Falling In Love
+Frank Sinatra - My Way
+Neil Diamond - Sweet Caroline
+Elton John - I'm Still Standing
+Elton John - Your Song
+Queen - We Are The Champions
+Queen - Somebody To Love
+ABBA - Waterloo
+Village People - Y.M.C.A.
+Bonnie Tyler - Total Eclipse Of The Heart
+a-ha - Take On Me
+Survivor - Eye Of The Tiger
+Europe - The Final Countdown
+Wham! - Wake Me Up Before You Go-Go
+Rick Astley - Never Gonna Give You Up
+Madonna - Like A Prayer
+Tina Turner - The Best
+Bryan Adams - Summer Of '69
+
+# 90s
+Whitney Houston - I Will Always Love You
+Celine Dion - My Heart Will Go On
+Cher - Believe
+Bon Jovi - It's My Life
+Oasis - Wonderwall
+Nirvana - Smells Like Teen Spirit
+Robbie Williams - Angels
+Backstreet Boys - Everybody
+Christina Aguilera - Genie In A Bottle
+Destiny's Child - Survivor
+
+# 2000s
+Avril Lavigne - Complicated
+Avril Lavigne - Sk8er Boi
+Kelly Clarkson - Since U Been Gone
+The Killers - Mr. Brightside
+Linkin Park - In The End
+Shakira - Hips Don't Lie
+Beyonce - Halo
+Amy Winehouse - Rehab
+Leona Lewis - Bleeding Love
+Coldplay - Viva La Vida
+Coldplay - Yellow
+Taylor Swift - Love Story
+Taylor Swift - You Belong With Me
+Katy Perry - Hot N Cold
+Miley Cyrus - Party In The U.S.A.
+
+# 2010s-today
+Adele - Hello
+Rihanna - Diamonds
+Katy Perry - Roar
+Miley Cyrus - Wrecking Ball
+Ed Sheeran - Perfect
+Pharrell Williams - Happy
+Justin Timberlake - Can't Stop The Feeling
+Maroon 5 - Sugar
+Lady Gaga - Shallow
+Lewis Capaldi - Someone You Loved
+Billie Eilish - Bad Guy
+Dua Lipa - Don't Start Now
+The Weeknd - Blinding Lights
+Olivia Rodrigo - Drivers License
+Harry Styles - As It Was
+
+# Christmas
+Mariah Carey - All I Want For Christmas Is You
+Wham! - Last Christmas
+Michael Buble - It's Beginning To Look A Lot Like Christmas
+Brenda Lee - Rockin' Around The Christmas Tree
+Bobby Helms - Jingle Bell Rock
+Jose Feliciano - Feliz Navidad
+
+# German (2 Christmas)
+Helene Fischer - Atemlos durch die Nacht
+Nena - 99 Luftballons
+Peter Fox - Haus am See
+Rolf Zuckowski - In der Weihnachtsbäckerei
+Helene Fischer - Stille Nacht
+
+# The Neighbourhood
+The Neighbourhood - Sweater Weather
