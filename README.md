@@ -525,8 +525,3 @@ on Linux, `~/Library/Caches|Application Support/usdb_karaoke` on macOS, `%LOCALA
   holders. Use this tool for **personal, private karaoke** only, and respect the terms of USDB and
   YouTube and the laws of your country.
 
----
-
-## Author
-
-Made by [@ParsaJahantab](https://github.com/ParsaJahantab).
